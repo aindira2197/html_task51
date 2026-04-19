@@ -1,0 +1,75 @@
+<div class="chat-app">
+  <div class="left-users">
+    <h2>Users</h2>
+    <ul>
+      <li>John Doe</li>
+      <li>Jane Doe</li>
+      <li>Bob Smith</li>
+      <li>Alice Johnson</li>
+      <li>Mike Brown</li>
+    </ul>
+  </div>
+  <div class="right-messages">
+    <h2>Messages</h2>
+    <div class="message-container">
+      <div class="message">
+        <p>John Doe: Hello, how are you?</p>
+        <span>10:00 AM</span>
+      </div>
+      <div class="message">
+        <p>Jane Doe: I'm good, thanks. How about you?</p>
+        <span>10:02 AM</span>
+      </div>
+      <div class="message">
+        <p>John Doe: I'm good too. Just got back from a meeting.</p>
+        <span>10:04 AM</span>
+      </div>
+    </div>
+    <input type="text" placeholder="Type a message...">
+    <button>Send</button>
+  </div>
+</div>
+<style>
+  .chat-app {
+    display: flex;
+    width: 800px;
+    height: 600px;
+    border: 1px solid #ccc;
+  }
+  .left-users {
+    width: 200px;
+    border-right: 1px solid #ccc;
+    padding: 20px;
+  }
+  .right-messages {
+    flex: 1;
+    padding: 20px;
+  }
+  .message-container {
+    margin-bottom: 20px;
+  }
+  .message {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+  }
+  .message p {
+    margin-bottom: 10px;
+  }
+  input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+  }
+  button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  button:hover {
+    background-color: #3e8e41;
+  }
+</style>
